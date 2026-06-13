@@ -47,18 +47,18 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-[100] border-b transition-all duration-500 ease-out ${
-        scrolled
+      className={`sticky top-0 z-[100] border-b transition-all duration-500 ease-out ${scrolled
           ? "bg-white/95 backdrop-blur-md border-gray-200 shadow-sm"
           : "bg-white/80 backdrop-blur border-gray-200/80"
-      }`}
+        }`}
     >
       <div className="h-[72px] md:h-[80px] max-w-[1200px] mx-auto px-4 flex items-center justify-between">
-        <a
-          href="#home"
-          className="text-xl md:text-2xl font-bold text-teal-600 transition-colors duration-300 hover:text-teal-700"
-        >
-          {t("brand")}
+        <a href="#home" className="flex items-center">
+          <img
+            src="/logo.png"
+            alt="Paradise Resort"
+            className="h-10 md:h-12 w-auto object-contain"
+          />
         </a>
 
         <nav className="hidden md:flex items-center gap-10">
@@ -66,11 +66,10 @@ export default function Navbar() {
             <a
               key={link.id}
               href={link.href}
-              className={`link-smooth text-base font-medium ${
-                active === link.id
+              className={`link-smooth text-base font-medium ${active === link.id
                   ? "text-teal-600 active"
                   : "text-gray-600 hover:text-teal-600"
-              }`}
+                }`}
             >
               {link.label}
             </a>
@@ -82,11 +81,10 @@ export default function Navbar() {
             <Link
               href="/"
               locale="en"
-              className={`px-2 py-1 rounded transition-all duration-300 ${
-                locale === "en"
+              className={`px-2 py-1 rounded transition-all duration-300 ${locale === "en"
                   ? "text-teal-600 bg-teal-50"
                   : "text-gray-500 hover:text-teal-600"
-              }`}
+                }`}
             >
               EN
             </Link>
@@ -94,11 +92,10 @@ export default function Navbar() {
             <Link
               href="/"
               locale="bn"
-              className={`px-2 py-1 rounded transition-all duration-300 ${
-                locale === "bn"
+              className={`px-2 py-1 rounded transition-all duration-300 ${locale === "bn"
                   ? "text-teal-600 bg-teal-50"
                   : "text-gray-500 hover:text-teal-600"
-              }`}
+                }`}
             >
               বাং
             </Link>
@@ -123,9 +120,8 @@ export default function Navbar() {
       </div>
 
       <div
-        className={`md:hidden border-t border-gray-200 bg-white overflow-hidden transition-all duration-500 ease-out ${
-          open ? "max-h-[60vh] py-3 opacity-100" : "max-h-0 py-0 opacity-0"
-        }`}
+        className={`md:hidden border-t border-gray-200 bg-white overflow-hidden transition-all duration-500 ease-out ${open ? "max-h-[60vh] py-3 opacity-100" : "max-h-0 py-0 opacity-0"
+          }`}
       >
         <div className="max-w-[1200px] mx-auto px-4 flex flex-col gap-2">
           {links.map((link) => (
@@ -133,11 +129,10 @@ export default function Navbar() {
               key={link.id}
               href={link.href}
               onClick={() => setOpen(false)}
-              className={`text-base font-medium py-2 px-3 rounded-md transition-all duration-300 ${
-                active === link.id
+              className={`text-base font-medium py-2 px-3 rounded-md transition-all duration-300 ${active === link.id
                   ? "text-teal-600 bg-teal-50"
                   : "text-gray-600 hover:bg-gray-50"
-              }`}
+                }`}
             >
               {link.label}
             </a>
@@ -148,11 +143,10 @@ export default function Navbar() {
               href="/"
               locale="en"
               onClick={() => setOpen(false)}
-              className={`px-3 py-1.5 rounded text-sm font-medium transition-all duration-300 ${
-                locale === "en"
+              className={`px-3 py-1.5 rounded text-sm font-medium transition-all duration-300 ${locale === "en"
                   ? "text-teal-600 bg-teal-50"
                   : "text-gray-600"
-              }`}
+                }`}
             >
               English
             </Link>
@@ -160,11 +154,10 @@ export default function Navbar() {
               href="/"
               locale="bn"
               onClick={() => setOpen(false)}
-              className={`px-3 py-1.5 rounded text-sm font-medium transition-all duration-300 ${
-                locale === "bn"
+              className={`px-3 py-1.5 rounded text-sm font-medium transition-all duration-300 ${locale === "bn"
                   ? "text-teal-600 bg-teal-50"
                   : "text-gray-600"
-              }`}
+                }`}
             >
               বাংলা
             </Link>
