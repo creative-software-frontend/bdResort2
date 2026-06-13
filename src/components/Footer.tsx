@@ -15,7 +15,13 @@ export default function Footer() {
       <div className="max-w-[1200px] mx-auto px-6">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <Reveal>
-            <h3 className="text-xl font-bold text-white">{t("brand")}</h3>
+            <a href="#home">
+              <img
+                src="/logo.png"
+                alt="Paradise Resort"
+                className="h-12 w-auto object-contain brightness-0 invert"
+              />
+            </a>
 
             <p className="mt-4 text-sm leading-relaxed text-gray-400">
               {t("description")}
