@@ -1,0 +1,154 @@
+{
+  "navbar": {
+    "home": "Home",
+    "features": "Features",
+    "rooms": "Rooms",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "book": "Book Now",
+    "brand": "Paradise Resort"
+  },
+  "hero": {
+    "title": "Escape To Paradise",
+    "subtitle": "Luxury resort experience with ocean views, spa, and world-class hospitality.",
+    "book": "Book Now",
+    "explore": "Explore Rooms"
+  },
+  "features": {
+    "eyebrow": "World-class amenities",
+    "title": "Resort Experiences",
+    "subtitle": "Everything you need for a perfect luxury stay, carefully curated for your comfort.",
+    "viewAll": "View all amenities",
+    "heroAlt": "Infinity Pool",
+    "mostPopular": "Most popular",
+    "infinityPool": "Infinity Pool",
+    "infinityPoolDesc": "Where the water meets the horizon — an ocean-facing experience that redefines stillness.",
+    "exploreExperience": "Explore experience",
+    "exclusive": "Exclusive",
+    "items": {
+      "spa": {
+        "title": "Luxury Spa",
+        "desc": "Full-body wellness and restoration treatments."
+      },
+      "oceanView": {
+        "title": "Ocean View Rooms",
+        "desc": "Wake to breathtaking sea views every morning."
+      },
+      "dining": {
+        "title": "Fine Dining",
+        "desc": "World-class chefs crafting gourmet experiences."
+      },
+      "wifi": {
+        "title": "High-Speed WiFi",
+        "desc": "Seamless connectivity across the entire resort."
+      },
+      "pickup": {
+        "title": "Airport Pickup",
+        "desc": "Smooth, curated arrival from the first moment."
+      }
+    }
+  },
+  "rooms": {
+    "eyebrow": "Luxury stays",
+    "title": "Our Rooms",
+    "subtitle": "Premium comfort with ocean-inspired design and world-class hospitality.",
+    "perNight": "/night",
+    "book": "Book Now →",
+    "items": {
+      "deluxe": {
+        "title": "Deluxe Room",
+        "desc": "Comfortable room with modern amenities and garden view."
+      },
+      "family": {
+        "title": "Family Suite",
+        "desc": "Spacious suite perfect for families with ocean view."
+      },
+      "villa": {
+        "title": "Ocean Villa",
+        "desc": "Private villa with direct access to beach and pool."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Resort Gallery",
+    "subtitle": "Drag to explore luxury moments",
+    "items": {
+      "pool": "Resort pool view",
+      "lounge": "Ocean lounge",
+      "room": "Luxury room",
+      "walkway": "Palm walkway",
+      "spa": "Spa experience"
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "Voices of Experience",
+    "prev": "Prev",
+    "next": "Next",
+    "items": {
+      "john": {
+        "name": "John Smith",
+        "role": "Traveler",
+        "text": "Amazing experience! The service and view were beyond expectations."
+      },
+      "emily": {
+        "name": "Emily Johnson",
+        "role": "Family Guest",
+        "text": "Perfect place for family vacation. Kids loved the pool and beach."
+      },
+      "michael": {
+        "name": "Michael Brown",
+        "role": "Couple Stay",
+        "text": "Very peaceful and romantic environment. Highly recommended."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact Us",
+    "title": "Plan Your Dream Stay",
+    "subtitle": "Tell us about your vacation and our team will prepare the perfect experience for you.",
+    "badge": "Luxury Experience",
+    "brand": "Paradise Resort",
+    "description": "Ocean views, luxury rooms, private villas, spa experiences, gourmet dining and unforgettable memories await.",
+    "location": "Dhaka, Bangladesh",
+    "phone": "+880 123 456 789",
+    "email": "reservations@paradiseresort.com",
+    "form": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "John Smith",
+      "email": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "checkIn": "Check-In",
+      "checkOut": "Check-Out",
+      "guests": "Guests",
+      "roomType": "Room Type",
+      "specialRequest": "Special Request",
+      "specialRequestPlaceholder": "Tell us about your preferred stay experience...",
+      "submit": "Request Reservation",
+      "guestOptions": {
+        "one": "1 Guest",
+        "two": "2 Guests",
+        "three": "3 Guests",
+        "fourPlus": "4+ Guests"
+      }
+    }
+  },
+  "footer": {
+    "brand": "Paradise Resort",
+    "description": "Luxury stay experience with world-class comfort, nature, and hospitality.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "email": "Email: info@resort.com",
+    "phone": "Phone: +880 123 456 789",
+    "location": "Dhaka, Bangladesh",
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    }
+  }
+}
